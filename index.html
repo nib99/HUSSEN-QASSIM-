@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hussen Qassim | Entrepreneur • Community Builder • Seattle, WA</title>
+  <meta name="description" content="Official website of Hussen Qassim - Entrepreneur, Community Builder, and Visionary based in Seattle, Washington. Connecting communities and building futures.">
+  <meta name="keywords" content="Hussen Qassim, Seattle entrepreneur, Washington community leader, Hussen Qassim official website, Seattle community builder">
+  <meta name="author" content="Hussen Qassim">
+  <meta property="og:title" content="Hussen Qassim | Entrepreneur &amp; Community Builder">
+  <meta property="og:description" content="Official website of Hussen Qassim - Entrepreneur, Community Builder based in Seattle, WA">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hussen Qassim | Entrepreneur &amp; Community Builder">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hussen Qassim",
+    "url": "https://hussenqassim.com",
+    "jobTitle": "Entrepreneur & Community Builder",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Seattle",
+      "addressRegion": "WA",
+      "addressCountry": "US"
+    },
+    "sameAs": ["https://www.facebook.com/carcar.haadii"]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&amp;family=Noto+Sans+Ethiopic:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sora: ['Sora', 'sans-serif'],
+            ethiopic: ['Noto Sans Ethiopic', 'sans-serif']
+          },
+          colors: {
+            navy: { 50: '#f0f4ff', 100: '#dbe4ff', 200: '#bac8ff', 300: '#91a7ff', 400: '#748ffc', 500: '#5c7cfa', 600: '#4c6ef5', 700: '#4263eb', 800: '#3b5bdb', 900: '#1a2744', 950: '#0f1a2e' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    * { scroll-behavior: smooth; }
+    .app-wrapper { height: 100%; overflow-y: auto; overflow-x: hidden; }
+    
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes slideInLeft { from { opacity: 0; transform: translateX(-60px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes slideInRight { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 20px rgba(92, 124, 250, 0.3); } 50% { box-shadow: 0 0 40px rgba(92, 124, 250, 0.6); } }
+    @keyframes spin-slow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes tree-sway { 0%, 100% { transform: rotate(-1deg); } 50% { transform: rotate(1deg); } }
+    @keyframes people-move { 0% { transform: translateX(0); } 25% { transform: translateX(10px); } 50% { transform: translateX(-5px); } 75% { transform: translateX(8px); } 100% { transform: translateX(0); } }
+    @keyframes particle { 0% { opacity: 0; transform: translateY(0) scale(0); } 50% { opacity: 1; } 100% { opacity: 0; transform: translateY(-80px) scale(1); } }
+    
+    .animate-float { animation: float 6s ease-in-out infinite; }
+    .animate-fade-up { animation: fadeInUp 0.8s ease-out forwards; }
+    .animate-slide-left { animation: slideInLeft 0.8s ease-out forwards; }
+    .animate-slide-right { animation: slideInRight 0.8s ease-out forwards; }
+    .animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+    .animate-tree-sway { animation: tree-sway 4s ease-in-out infinite; transform-origin: bottom center; }
+    .animate-people { animation: people-move 8s ease-in-out infinite; }
+    
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+    .delay-400 { animation-delay: 0.4s; }
+    .delay-500 { animation-delay: 0.5s; }
+    .delay-600 { animation-delay: 0.6s; }
+    
+    .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+    .glass-light { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.3); }
+    
+    .gradient-text { background: linear-gradient(135deg, #5c7cfa, #91a7ff, #ffffff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    
+    .nav-active { color: #5c7cfa; border-bottom: 2px solid #5c7cfa; }
+    
+    .section-reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+    .section-reveal.visible { opacity: 1; transform: translateY(0); }
+    
+    .dark-mode .glass-light { background: rgba(15, 26, 46, 0.85); border-color: rgba(255,255,255,0.1); }
+    .dark-mode .text-navy-950 { color: #ffffff; }
+    .dark-mode .text-navy-900 { color: #dbe4ff; }
+    .dark-mode .bg-white { background: #0f1a2e; }
+    .dark-mode .bg-gray-50 { background: #1a2744; }
+    
+    .odaa-tree-container { position: relative; width: 100%; max-width: 500px; height: 350px; margin: 0 auto; }
+    
+    .chatbot-container { position: fixed; bottom: 20px; right: 20px; z-index: 1000; }
+    .chat-window { width: 320px; height: 400px; display: none; }
+    .chat-window.open { display: flex; }
+    
+    .lang-btn.active { background: #4c6ef5; color: white; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+ </head>
+ <body class="h-full font-sora">
+  <div class="app-wrapper w-full" id="app-wrapper">
+   <!-- Navigation -->
+   <nav id="main-nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: rgba(15, 26, 46, 0.95); backdrop-filter: blur(12px);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-16">
+      <a href="#hero" class="text-white font-bold text-xl tracking-tight">H<span class="text-navy-400">Q</span></a>
+      <div class="hidden md:flex items-center gap-6">
+       <a href="#hero" class="nav-link text-sm text-gray-300 hover:text-white transition-colors pb-1" data-lang-key="nav_home">Home</a> <a href="#about" class="nav-link text-sm text-gray-300 hover:text-white transition-colors pb-1" data-lang-key="nav_about">About</a> <a href="#skills" class="nav-link text-sm text-gray-300 hover:text-white transition-colors pb-1" data-lang-key="nav_skills">Skills</a> <a href="#portfolio" class="nav-link text-sm text-gray-300 hover:text-white transition-colors pb-1" data-lang-key="nav_portfolio">Portfolio</a> <a href="#testimonials" class="nav-link text-sm text-gray-300 hover:text-white transition-colors pb-1" data-lang-key="nav_testimonials">Testimonials</a> <a href="#contact" class="nav-link text-sm text-gray-300 hover:text-white transition-colors pb-1" data-lang-key="nav_contact">Contact</a>
+      </div>
+      <div class="flex items-center gap-3">
+       <!-- Language Switcher -->
+       <div class="flex gap-1">
+        <button class="lang-btn active text-xs px-2 py-1 rounded" data-lang="en">EN</button> <button class="lang-btn text-xs px-2 py-1 rounded text-gray-400 hover:text-white" data-lang="om">OM</button> <button class="lang-btn text-xs px-2 py-1 rounded text-gray-400 hover:text-white" data-lang="am">አማ</button>
+       </div><!-- Dark Mode Toggle --> <button id="theme-toggle" class="text-gray-300 hover:text-white p-2 rounded-lg transition-colors"> <i data-lucide="moon" class="w-5 h-5"></i> </button> <!-- Mobile Menu --> <button id="mobile-menu-btn" class="md:hidden text-gray-300 hover:text-white p-2"> <i data-lucide="menu" class="w-5 h-5"></i> </button>
+      </div>
+     </div>
+    </div><!-- Mobile Menu Panel -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-950 border-t border-navy-800 px-4 pb-4">
+     <a href="#hero" class="block py-2 text-gray-300 hover:text-white" data-lang-key="nav_home">Home</a> <a href="#about" class="block py-2 text-gray-300 hover:text-white" data-lang-key="nav_about">About</a> <a href="#skills" class="block py-2 text-gray-300 hover:text-white" data-lang-key="nav_skills">Skills</a> <a href="#portfolio" class="block py-2 text-gray-300 hover:text-white" data-lang-key="nav_portfolio">Portfolio</a> <a href="#testimonials" class="block py-2 text-gray-300 hover:text-white" data-lang-key="nav_testimonials">Testimonials</a> <a href="#contact" class="block py-2 text-gray-300 hover:text-white" data-lang-key="nav_contact">Contact</a>
+    </div>
+   </nav><!-- Hero Section -->
+   <section id="hero" class="relative w-full min-h-screen flex items-center overflow-hidden" style="background: linear-gradient(135deg, #0f1a2e 0%, #1a2744 40%, #0f1a2e 100%);">
+    <!-- Animated particles -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+     <div class="absolute top-20 left-10 w-2 h-2 bg-navy-400 rounded-full animate-float opacity-40"></div>
+     <div class="absolute top-40 right-20 w-3 h-3 bg-navy-300 rounded-full animate-float delay-200 opacity-30"></div>
+     <div class="absolute bottom-40 left-1/4 w-2 h-2 bg-navy-500 rounded-full animate-float delay-400 opacity-50"></div>
+     <div class="absolute top-1/3 right-1/3 w-4 h-4 bg-navy-400 rounded-full animate-float delay-300 opacity-20"></div>
+     <div class="absolute bottom-20 right-10 w-2 h-2 bg-navy-300 rounded-full animate-float delay-500 opacity-40"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-32">
+     <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Left Content -->
+      <div class="text-center lg:text-left"><!-- Profile Photo Upload -->
+       <div class="mb-8 flex justify-center lg:justify-start">
+        <div class="relative">
+         <div id="profile-photo" class="w-32 h-32 rounded-2xl bg-gradient-to-br from-navy-400 to-navy-600 flex items-center justify-center border-4 border-navy-300 shadow-lg cursor-pointer hover:shadow-xl transition-shadow overflow-hidden"><i data-lucide="camera" class="w-8 h-8 text-white"></i>
+         </div><label for="photo-input" class="absolute bottom-0 right-0 w-8 h-8 bg-navy-500 hover:bg-navy-400 rounded-full flex items-center justify-center cursor-pointer border-2 border-white transition-colors"> <i data-lucide="plus" class="w-4 h-4 text-white"></i> </label> <input type="file" id="photo-input" accept="image/*" style="display: none;">
+        </div>
+       </div>
+       <div class="animate-fade-up opacity-0" style="animation-fill-mode: forwards;">
+        <p class="text-navy-300 text-sm uppercase tracking-[0.3em] mb-4 font-bold" data-lang-key="hero_welcome">WELCOME TO THE OFFICIAL SITE OF</p>
+        <h1 id="hero-title" class="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-4 uppercase">HUSSEN<br><span class="gradient-text">QASSIM</span></h1>
+        <p id="hero-subtitle" class="text-lg sm:text-xl text-navy-200 mb-2 font-bold" data-lang-key="hero_subtitle">Entrepreneur • Community Builder • Visionary</p>
+        <p class="text-navy-400 flex items-center justify-center lg:justify-start gap-2 mb-8 font-bold"><i data-lucide="map-pin" class="w-4 h-4"></i> <span>Seattle, Washington</span></p>
+       </div>
+       <div class="flex flex-wrap gap-4 justify-center lg:justify-start animate-fade-up opacity-0 delay-200" style="animation-fill-mode: forwards;">
+        <a href="#contact" class="px-8 py-3 bg-navy-600 hover:bg-navy-500 text-white rounded-full font-bold transition-all hover:scale-105 animate-pulse-glow" data-lang-key="hero_cta_contact">CONTACT ME</a> <a href="#portfolio" class="px-8 py-3 border border-navy-400 text-navy-200 hover:bg-navy-800 rounded-full font-bold transition-all hover:scale-105" data-lang-key="hero_cta_projects">VIEW PROJECTS</a> <a href="https://www.facebook.com/carcar.haadii" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white rounded-full font-bold transition-all hover:scale-105 flex items-center gap-2"> <i data-lucide="facebook" class="w-4 h-4"></i> FACEBOOK </a>
+       </div>
+      </div><!-- Right - Odaa Bultum Tree with Oromo Assembly -->
+      <div class="animate-fade-up opacity-0 delay-300" style="animation-fill-mode: forwards;">
+       <div class="odaa-tree-container">
+        <!-- Odaa Tree SVG -->
+        <svg viewbox="0 0 400 350" class="w-full h-full animate-tree-sway" xmlns="http://www.w3.org/2000/svg">
+         <!-- Ground --> <ellipse cx="200" cy="320" rx="160" ry="20" fill="#1a4a2a" opacity="0.6" /> <!-- Tree trunk --> <path d="M185 320 L190 240 Q195 200 200 180 Q205 200 210 240 L215 320 Z" fill="#5a3a1a" /> <path d="M190 280 Q170 260 155 270" fill="none" stroke="#5a3a1a" stroke-width="4" stroke-linecap="round" /> <path d="M210 260 Q230 240 245 250" fill="none" stroke="#5a3a1a" stroke-width="4" stroke-linecap="round" /> <!-- Tree canopy --> <ellipse cx="200" cy="130" rx="120" ry="90" fill="#1a6b35" opacity="0.9" /> <ellipse cx="160" cy="110" rx="60" ry="50" fill="#228b3a" opacity="0.8" /> <ellipse cx="240" cy="110" rx="60" ry="50" fill="#228b3a" opacity="0.8" /> <ellipse cx="200" cy="90" rx="70" ry="55" fill="#2da44e" opacity="0.7" /> <ellipse cx="180" cy="140" rx="50" ry="35" fill="#1a6b35" opacity="0.6" /> <ellipse cx="220" cy="140" rx="50" ry="35" fill="#1a6b35" opacity="0.6" /> <!-- Light spots on canopy --> <ellipse cx="180" cy="95" rx="20" ry="15" fill="#3dcc5e" opacity="0.3" /> <ellipse cx="225" cy="105" rx="15" ry="12" fill="#3dcc5e" opacity="0.25" /> <!-- Stars/decorations --> <circle cx="150" cy="60" r="2" fill="#ffd700" opacity="0.8" /> <circle cx="250" cy="70" r="2" fill="#ffd700" opacity="0.6" /> <circle cx="200" cy="50" r="2.5" fill="#ffd700" opacity="0.9" />
+        </svg><!-- Animated Oromo Assembly People -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-1 animate-people">
+         <svg width="20" height="30" viewbox="0 0 20 30"><circle cx="10" cy="6" r="5" fill="#8b6914" /><rect x="7" y="11" width="6" height="12" rx="2" fill="#d4a017" /><rect x="6" y="23" width="3" height="6" rx="1" fill="#5a3a1a" /><rect x="11" y="23" width="3" height="6" rx="1" fill="#5a3a1a" />
+         </svg>
+         <svg width="20" height="30" viewbox="0 0 20 30"><circle cx="10" cy="6" r="5" fill="#6b4e12" /><rect x="7" y="11" width="6" height="12" rx="2" fill="#228b3a" /><rect x="6" y="23" width="3" height="6" rx="1" fill="#5a3a1a" /><rect x="11" y="23" width="3" height="6" rx="1" fill="#5a3a1a" />
+         </svg>
+         <svg width="20" height="30" viewbox="0 0 20 30"><circle cx="10" cy="6" r="5" fill="#8b6914" /><rect x="7" y="11" width="6" height="12" rx="2" fill="#c0392b" /><rect x="6" y="23" width="3" height="6" rx="1" fill="#5a3a1a" /><rect x="11" y="23" width="3" height="6" rx="1" fill="#5a3a1a" />
+         </svg>
+         <svg width="20" height="30" viewbox="0 0 20 30"><circle cx="10" cy="6" r="5" fill="#6b4e12" /><rect x="7" y="11" width="6" height="12" rx="2" fill="#ffffff" /><rect x="6" y="23" width="3" height="6" rx="1" fill="#5a3a1a" /><rect x="11" y="23" width="3" height="6" rx="1" fill="#5a3a1a" />
+         </svg>
+         <svg width="20" height="30" viewbox="0 0 20 30"><circle cx="10" cy="6" r="5" fill="#8b6914" /><rect x="7" y="11" width="6" height="12" rx="2" fill="#4c6ef5" /><rect x="6" y="23" width="3" height="6" rx="1" fill="#5a3a1a" /><rect x="11" y="23" width="3" height="6" rx="1" fill="#5a3a1a" />
+         </svg>
+         <svg width="20" height="30" viewbox="0 0 20 30"><circle cx="10" cy="6" r="5" fill="#6b4e12" /><rect x="7" y="11" width="6" height="12" rx="2" fill="#d4a017" /><rect x="6" y="23" width="3" height="6" rx="1" fill="#5a3a1a" /><rect x="11" y="23" width="3" height="6" rx="1" fill="#5a3a1a" />
+         </svg>
+         <svg width="20" height="30" viewbox="0 0 20 30"><circle cx="10" cy="6" r="5" fill="#8b6914" /><rect x="7" y="11" width="6" height="12" rx="2" fill="#228b3a" /><rect x="6" y="23" width="3" height="6" rx="1" fill="#5a3a1a" /><rect x="11" y="23" width="3" height="6" rx="1" fill="#5a3a1a" />
+         </svg>
+        </div><!-- Caption -->
+        <p class="absolute -bottom-4 left-1/2 -translate-x-1/2 text-navy-400 text-xs text-center whitespace-nowrap" data-lang-key="odaa_caption">Odaa Bultum — Symbol of Oromo Unity &amp; Peace</p>
+       </div>
+      </div>
+     </div><!-- Scroll indicator -->
+     <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-float">
+      <i data-lucide="chevron-down" class="w-6 h-6 text-navy-400"></i>
+     </div>
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="w-full py-24 bg-white relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-navy-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+     <div class="section-reveal">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+       <!-- Profile Image Placeholder -->
+       <div class="relative">
+        <div class="w-72 h-72 sm:w-80 sm:h-80 mx-auto rounded-2xl bg-gradient-to-br from-navy-600 to-navy-800 flex items-center justify-center shadow-2xl overflow-hidden relative">
+         <div class="absolute inset-0 bg-gradient-to-t from-navy-900/50 to-transparent"></div>
+         <div class="relative text-center text-white p-6">
+          <div class="w-24 h-24 mx-auto rounded-full bg-navy-400/30 flex items-center justify-center mb-4">
+           <i data-lucide="user" class="w-12 h-12 text-navy-200"></i>
+          </div>
+          <p class="text-lg font-bold">Hussen Qassim</p>
+          <p class="text-navy-300 text-sm font-semibold">Seattle, WA</p>
+         </div>
+        </div><!-- Floating badge -->
+        <div class="absolute -bottom-4 -right-4 sm:right-8 glass-light rounded-xl p-3 shadow-lg">
+         <p class="text-sm font-bold text-navy-900">🏆 Community Leader</p>
+        </div>
+       </div><!-- About Content -->
+       <div>
+        <p class="text-navy-500 text-sm uppercase tracking-[0.2em] mb-2" data-lang-key="about_label">About</p>
+        <h2 id="about-heading" class="text-3xl sm:text-4xl font-bold text-navy-950 mb-6" data-lang-key="about_heading">The Story Behind the Vision</h2>
+        <p id="about-text" class="text-gray-600 leading-relaxed mb-6" data-lang-key="about_text">Hussen Qassim is a visionary entrepreneur and community builder based in Seattle, Washington. With deep roots in the Oromo community, he bridges cultures and creates opportunities that uplift those around him. His journey from humble beginnings to becoming a respected figure in Seattle's diverse landscape is a testament to perseverance, faith, and an unwavering commitment to community.</p>
+        <p class="text-gray-600 leading-relaxed mb-8" data-lang-key="about_text_2">Through his work, Hussen has touched countless lives — connecting people, fostering business relationships, and championing the values of unity, hard work, and mutual respect that define the Oromo spirit under the sacred Odaa tree.</p><!-- Stats -->
+        <div class="grid grid-cols-3 gap-4">
+         <div class="text-center p-4 rounded-xl bg-navy-50">
+          <p class="text-2xl font-bold text-navy-700">10+</p>
+          <p class="text-xs text-gray-500" data-lang-key="stat_years">Years Experience</p>
+         </div>
+         <div class="text-center p-4 rounded-xl bg-navy-50">
+          <p class="text-2xl font-bold text-navy-700">500+</p>
+          <p class="text-xs text-gray-500" data-lang-key="stat_connections">Connections</p>
+         </div>
+         <div class="text-center p-4 rounded-xl bg-navy-50">
+          <p class="text-2xl font-bold text-navy-700">20+</p>
+          <p class="text-xs text-gray-500" data-lang-key="stat_projects">Projects</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Skills Section -->
+   <section id="skills" class="w-full py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="section-reveal">
+      <div class="text-center mb-16">
+       <p class="text-navy-500 text-sm uppercase tracking-[0.2em] mb-2 font-bold" data-lang-key="skills_label">Expertise</p>
+       <h2 class="text-3xl sm:text-4xl font-bold text-navy-950" data-lang-key="skills_heading">Skills &amp; Expertise</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+       <!-- Skill Cards -->
+       <div class="group bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+        <div class="w-14 h-14 rounded-xl bg-navy-100 flex items-center justify-center mb-5 group-hover:bg-navy-600 group-hover:text-white transition-colors">
+         <i data-lucide="briefcase" class="w-7 h-7 text-navy-600 group-hover:text-white"></i>
+        </div>
+        <h3 class="text-lg font-bold text-navy-950 mb-2" data-lang-key="skill_business">Business &amp; Entrepreneurship</h3>
+        <p class="text-gray-500 text-sm font-semibold" data-lang-key="skill_business_desc">Building and scaling ventures that create value for communities and stakeholders.</p>
+       </div>
+       <div class="group bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+        <div class="w-14 h-14 rounded-xl bg-navy-100 flex items-center justify-center mb-5 group-hover:bg-navy-600 group-hover:text-white transition-colors">
+         <i data-lucide="users" class="w-7 h-7 text-navy-600 group-hover:text-white"></i>
+        </div>
+        <h3 class="text-lg font-semibold text-navy-950 mb-2" data-lang-key="skill_leadership">Leadership &amp; Community</h3>
+        <p class="text-gray-500 text-sm" data-lang-key="skill_leadership_desc">Inspiring and leading diverse groups toward shared goals and collective success.</p>
+       </div>
+       <div class="group bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+        <div class="w-14 h-14 rounded-xl bg-navy-100 flex items-center justify-center mb-5 group-hover:bg-navy-600 group-hover:text-white transition-colors">
+         <i data-lucide="globe" class="w-7 h-7 text-navy-600 group-hover:text-white"></i>
+        </div>
+        <h3 class="text-lg font-semibold text-navy-950 mb-2" data-lang-key="skill_networking">Networking &amp; Relations</h3>
+        <p class="text-gray-500 text-sm" data-lang-key="skill_networking_desc">Connecting people and organizations to create meaningful, lasting partnerships.</p>
+       </div>
+       <div class="group bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+        <div class="w-14 h-14 rounded-xl bg-navy-100 flex items-center justify-center mb-5 group-hover:bg-navy-600 group-hover:text-white transition-colors">
+         <i data-lucide="heart" class="w-7 h-7 text-navy-600 group-hover:text-white"></i>
+        </div>
+        <h3 class="text-lg font-semibold text-navy-950 mb-2" data-lang-key="skill_community">Community Engagement</h3>
+        <p class="text-gray-500 text-sm" data-lang-key="skill_community_desc">Active participation in building stronger, more connected communities in Seattle.</p>
+       </div>
+       <div class="group bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+        <div class="w-14 h-14 rounded-xl bg-navy-100 flex items-center justify-center mb-5 group-hover:bg-navy-600 group-hover:text-white transition-colors">
+         <i data-lucide="trending-up" class="w-7 h-7 text-navy-600 group-hover:text-white"></i>
+        </div>
+        <h3 class="text-lg font-semibold text-navy-950 mb-2" data-lang-key="skill_strategy">Strategic Planning</h3>
+        <p class="text-gray-500 text-sm" data-lang-key="skill_strategy_desc">Developing long-term strategies that drive sustainable growth and impact.</p>
+       </div>
+       <div class="group bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-gray-100">
+        <div class="w-14 h-14 rounded-xl bg-navy-100 flex items-center justify-center mb-5 group-hover:bg-navy-600 group-hover:text-white transition-colors">
+         <i data-lucide="shield" class="w-7 h-7 text-navy-600 group-hover:text-white"></i>
+        </div>
+        <h3 class="text-lg font-semibold text-navy-950 mb-2" data-lang-key="skill_advocacy">Cultural Advocacy</h3>
+        <p class="text-gray-500 text-sm" data-lang-key="skill_advocacy_desc">Championing Oromo culture, heritage, and values in the Pacific Northwest.</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Portfolio Section -->
+   <section id="portfolio" class="w-full py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="section-reveal">
+      <div class="text-center mb-16">
+       <p class="text-navy-500 text-sm uppercase tracking-[0.2em] mb-2 font-bold" data-lang-key="portfolio_label">Portfolio</p>
+       <h2 class="text-3xl sm:text-4xl font-bold text-navy-950" data-lang-key="portfolio_heading">Projects &amp; Achievements</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+       <div class="group rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100">
+        <div class="h-48 bg-gradient-to-br from-navy-600 to-navy-800 flex items-center justify-center relative overflow-hidden">
+         <div class="absolute inset-0 bg-navy-900/20 group-hover:bg-navy-900/0 transition-colors"></div><i data-lucide="building" class="w-16 h-16 text-navy-200 group-hover:scale-110 transition-transform"></i>
+        </div>
+        <div class="p-6">
+         <h3 class="font-bold text-navy-950 mb-2" data-lang-key="project_1_title">Business Ventures</h3>
+         <p class="text-gray-500 text-sm font-semibold" data-lang-key="project_1_desc">Multiple successful business initiatives serving the Seattle community.</p>
+         <div class="mt-4 flex gap-2">
+          <span class="text-xs px-3 py-1 bg-navy-50 text-navy-600 rounded-full">Business</span> <span class="text-xs px-3 py-1 bg-navy-50 text-navy-600 rounded-full">Growth</span>
+         </div>
+        </div>
+       </div>
+       <div class="group rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100">
+        <div class="h-48 bg-gradient-to-br from-green-600 to-green-800 flex items-center justify-center relative overflow-hidden">
+         <div class="absolute inset-0 bg-green-900/20 group-hover:bg-green-900/0 transition-colors"></div><i data-lucide="users" class="w-16 h-16 text-green-200 group-hover:scale-110 transition-transform"></i>
+        </div>
+        <div class="p-6">
+         <h3 class="font-semibold text-navy-950 mb-2" data-lang-key="project_2_title">Community Events</h3>
+         <p class="text-gray-500 text-sm" data-lang-key="project_2_desc">Organizing cultural events that bring the Oromo diaspora together.</p>
+         <div class="mt-4 flex gap-2">
+          <span class="text-xs px-3 py-1 bg-green-50 text-green-600 rounded-full">Culture</span> <span class="text-xs px-3 py-1 bg-green-50 text-green-600 rounded-full">Unity</span>
+         </div>
+        </div>
+       </div>
+       <div class="group rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100">
+        <div class="h-48 bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center relative overflow-hidden">
+         <div class="absolute inset-0 bg-amber-900/20 group-hover:bg-amber-900/0 transition-colors"></div><i data-lucide="award" class="w-16 h-16 text-amber-200 group-hover:scale-110 transition-transform"></i>
+        </div>
+        <div class="p-6">
+         <h3 class="font-semibold text-navy-950 mb-2" data-lang-key="project_3_title">Youth Mentorship</h3>
+         <p class="text-gray-500 text-sm" data-lang-key="project_3_desc">Guiding the next generation of Oromo youth toward success and leadership.</p>
+         <div class="mt-4 flex gap-2">
+          <span class="text-xs px-3 py-1 bg-amber-50 text-amber-600 rounded-full">Youth</span> <span class="text-xs px-3 py-1 bg-amber-50 text-amber-600 rounded-full">Mentorship</span>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Testimonials Section -->
+   <section id="testimonials" class="w-full py-24 relative overflow-hidden" style="background: linear-gradient(135deg, #0f1a2e, #1a2744);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+     <div class="section-reveal">
+      <div class="text-center mb-16">
+       <p class="text-navy-400 text-sm uppercase tracking-[0.2em] mb-2 font-bold" data-lang-key="testimonials_label">Testimonials</p>
+       <h2 class="text-3xl sm:text-4xl font-bold text-white" data-lang-key="testimonials_heading">What People Say</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+       <div class="glass rounded-2xl p-8">
+        <div class="flex gap-1 mb-4">
+         <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+        </div>
+        <p class="text-navy-200 text-sm mb-6 font-semibold" data-lang-key="testimonial_1">"Hussen is a true leader. His dedication to the community is unmatched. He brings people together in ways that inspire everyone around him."</p>
+        <div class="flex items-center gap-3">
+         <div class="w-10 h-10 rounded-full bg-navy-600 flex items-center justify-center text-white text-sm font-bold">
+          A
+         </div>
+         <div>
+          <p class="text-white text-sm font-bold">Ahmed M.</p>
+          <p class="text-navy-400 text-xs font-semibold">Community Member</p>
+         </div>
+        </div>
+       </div>
+       <div class="glass rounded-2xl p-8">
+        <div class="flex gap-1 mb-4">
+         <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+        </div>
+        <p class="text-navy-200 text-sm mb-6" data-lang-key="testimonial_2">"Working with Hussen opened doors I never thought possible. His network and vision are remarkable. A genuinely trustworthy person."</p>
+        <div class="flex items-center gap-3">
+         <div class="w-10 h-10 rounded-full bg-green-600 flex items-center justify-center text-white text-sm font-bold">
+          F
+         </div>
+         <div>
+          <p class="text-white text-sm font-medium">Fatima K.</p>
+          <p class="text-navy-400 text-xs">Business Partner</p>
+         </div>
+        </div>
+       </div>
+       <div class="glass rounded-2xl p-8">
+        <div class="flex gap-1 mb-4">
+         <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+        </div>
+        <p class="text-navy-200 text-sm mb-6" data-lang-key="testimonial_3">"Hussen's commitment to preserving our culture while building bridges in Seattle is inspiring. He represents the best of our community."</p>
+        <div class="flex items-center gap-3">
+         <div class="w-10 h-10 rounded-full bg-amber-600 flex items-center justify-center text-white text-sm font-bold">
+          O
+         </div>
+         <div>
+          <p class="text-white text-sm font-medium">Omar H.</p>
+          <p class="text-navy-400 text-xs">Cultural Advocate</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contact" class="w-full py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="section-reveal">
+      <div class="text-center mb-16">
+       <p class="text-navy-500 text-sm uppercase tracking-[0.2em] mb-2 font-bold" data-lang-key="contact_label">Contact</p>
+       <h2 id="contact-heading" class="text-3xl sm:text-4xl font-bold text-navy-950" data-lang-key="contact_heading">Get In Touch</h2>
+       <p class="text-gray-500 mt-4 max-w-lg mx-auto font-semibold" data-lang-key="contact_desc">Have a question, business proposal, or just want to connect? Reach out below.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-12">
+       <!-- Contact Form -->
+       <div class="bg-gray-50 rounded-2xl p-8">
+        <form id="contact-form" class="space-y-5">
+         <div>
+          <label for="contact-name" class="block text-sm font-bold text-navy-900 mb-1" data-lang-key="form_name">Full Name</label> <input type="text" id="contact-name" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-navy-500 focus:ring-2 focus:ring-navy-200 outline-none transition-all" placeholder="Your name">
+         </div>
+         <div>
+          <label for="contact-email" class="block text-sm font-bold text-navy-900 mb-1" data-lang-key="form_email">Email Address</label> <input type="email" id="contact-email" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-navy-500 focus:ring-2 focus:ring-navy-200 outline-none transition-all" placeholder="you@example.com">
+         </div><!-- Honeypot -->
+         <div style="position: absolute; left: -9999px;">
+          <input type="text" name="website" id="honeypot" tabindex="-1" autocomplete="off">
+         </div>
+         <div>
+          <label for="contact-message" class="block text-sm font-medium text-navy-900 mb-1" data-lang-key="form_message">Message</label> <textarea id="contact-message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-navy-500 focus:ring-2 focus:ring-navy-200 outline-none transition-all resize-none" placeholder="Your message..."></textarea>
+         </div><button type="submit" id="submit-btn" class="w-full py-3 bg-navy-700 hover:bg-navy-600 text-white rounded-xl font-medium transition-all hover:scale-[1.02] flex items-center justify-center gap-2"> <i data-lucide="send" class="w-4 h-4"></i> <span data-lang-key="form_send">Send Message</span> </button>
+         <div id="form-status" class="hidden text-center text-sm py-2 rounded-lg"></div>
+        </form>
+       </div><!-- Contact Info -->
+       <div class="flex flex-col justify-center gap-6">
+        <div class="flex items-start gap-4">
+         <div class="w-12 h-12 rounded-xl bg-navy-100 flex items-center justify-center flex-shrink-0">
+          <i data-lucide="map-pin" class="w-5 h-5 text-navy-600"></i>
+         </div>
+         <div>
+          <h4 class="font-medium text-navy-950" data-lang-key="contact_location">Location</h4>
+          <p class="text-gray-500 text-sm">Seattle, Washington, USA</p>
+         </div>
+        </div>
+        <div class="flex items-start gap-4">
+         <div class="w-12 h-12 rounded-xl bg-navy-100 flex items-center justify-center flex-shrink-0">
+          <i data-lucide="facebook" class="w-5 h-5 text-navy-600"></i>
+         </div>
+         <div>
+          <h4 class="font-medium text-navy-950">Facebook</h4><a href="https://www.facebook.com/carcar.haadii" target="_blank" rel="noopener noreferrer" class="text-navy-500 hover:text-navy-700 text-sm transition-colors">facebook.com/carcar.haadii</a>
+         </div>
+        </div>
+        <div class="flex items-start gap-4">
+         <div class="w-12 h-12 rounded-xl bg-navy-100 flex items-center justify-center flex-shrink-0">
+          <i data-lucide="mail" class="w-5 h-5 text-navy-600"></i>
+         </div>
+         <div>
+          <h4 class="font-medium text-navy-950" data-lang-key="contact_email_label">Email</h4>
+          <p class="text-gray-500 text-sm">hussenqassim@email.com</p>
+         </div>
+        </div><!-- Social Links -->
+        <div class="mt-6 pt-6 border-t border-gray-200">
+         <p class="text-sm font-medium text-navy-950 mb-4" data-lang-key="social_follow">Follow &amp; Connect</p>
+         <div class="flex gap-3">
+          <a href="https://www.facebook.com/carcar.haadii" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-blue-600 hover:bg-blue-500 flex items-center justify-center text-white transition-colors"> <i data-lucide="facebook" class="w-5 h-5"></i> </a> <a href="#" class="w-10 h-10 rounded-full bg-green-600 hover:bg-green-500 flex items-center justify-center text-white transition-colors"> <i data-lucide="phone" class="w-5 h-5"></i> </a> <a href="#" class="w-10 h-10 rounded-full bg-navy-700 hover:bg-navy-600 flex items-center justify-center text-white transition-colors"> <i data-lucide="linkedin" class="w-5 h-5"></i> </a> <a href="#" class="w-10 h-10 rounded-full bg-sky-500 hover:bg-sky-400 flex items-center justify-center text-white transition-colors"> <i data-lucide="twitter" class="w-5 h-5"></i> </a>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Newsletter Section -->
+   <section class="w-full py-16 bg-gradient-to-r from-navy-800 to-navy-900">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+     <h3 class="text-2xl font-bold text-white mb-3" data-lang-key="newsletter_heading">Stay Connected</h3>
+     <p class="text-navy-300 mb-6" data-lang-key="newsletter_desc">Subscribe for updates on community events, projects, and news.</p>
+     <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+      <input type="email" id="newsletter-email" required placeholder="Enter your email" class="flex-1 px-4 py-3 rounded-xl bg-navy-700/50 border border-navy-600 text-white placeholder-navy-400 focus:border-navy-400 focus:ring-2 focus:ring-navy-400/30 outline-none"> <button type="submit" id="newsletter-btn" class="px-6 py-3 bg-navy-500 hover:bg-navy-400 text-white rounded-xl font-medium transition-all" data-lang-key="newsletter_subscribe">Subscribe</button>
+     </form>
+     <div id="newsletter-status" class="hidden text-sm mt-3"></div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="w-full py-12 bg-navy-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid md:grid-cols-3 gap-8 items-center">
+      <div>
+       <p class="text-white font-bold text-xl">H<span class="text-navy-400">Q</span></p>
+       <p class="text-navy-400 text-sm mt-2">Hussen Qassim © 2024</p>
+      </div>
+      <div class="text-center">
+       <p class="text-navy-400 text-sm" data-lang-key="footer_tagline">Building bridges, empowering communities.</p>
+      </div>
+      <div class="text-right">
+       <p class="text-navy-500 text-xs">Developed by <a href="https://nibrasportfolio.vercel.app" target="_blank" rel="noopener noreferrer" class="text-navy-300 hover:text-white transition-colors">Nibras Ahmed</a></p>
+       <p class="text-navy-600 text-xs mt-1">+251953536342</p>
+      </div>
+     </div>
+    </div>
+   </footer><!-- AI Chatbot -->
+   <div class="chatbot-container">
+    <div id="chat-window" class="chat-window flex-col rounded-2xl overflow-hidden shadow-2xl" style="background: #0f1a2e; border: 1px solid rgba(92, 124, 250, 0.3);">
+     <div class="flex items-center justify-between p-4 border-b border-navy-800">
+      <div class="flex items-center gap-2">
+       <div class="w-8 h-8 rounded-full bg-navy-600 flex items-center justify-center">
+        <i data-lucide="bot" class="w-4 h-4 text-white"></i>
+       </div><span class="text-white text-sm font-medium">HQ Assistant</span>
+      </div><button id="close-chat" class="text-navy-400 hover:text-white"> <i data-lucide="x" class="w-5 h-5"></i> </button>
+     </div>
+     <div id="chat-messages" class="flex-1 overflow-y-auto p-4 space-y-3" style="height: 280px;">
+      <div class="flex gap-2">
+       <div class="w-6 h-6 rounded-full bg-navy-600 flex items-center justify-center flex-shrink-0 mt-1">
+        <i data-lucide="bot" class="w-3 h-3 text-white"></i>
+       </div>
+       <div class="bg-navy-800 rounded-xl rounded-tl-none p-3 max-w-[80%]">
+        <p class="text-navy-200 text-xs">Assalamu Alaikum! 👋 I'm Hussen's virtual assistant. How can I help you today? Ask me about his work, community, or how to get in touch!</p>
+       </div>
+      </div>
+     </div>
+     <div class="p-3 border-t border-navy-800">
+      <form id="chat-form" class="flex gap-2">
+       <input type="text" id="chat-input" placeholder="Type a message..." class="flex-1 px-3 py-2 bg-navy-800 border border-navy-700 rounded-lg text-white text-xs placeholder-navy-500 outline-none focus:border-navy-500"> <button type="submit" class="p-2 bg-navy-600 hover:bg-navy-500 rounded-lg transition-colors"> <i data-lucide="send" class="w-4 h-4 text-white"></i> </button>
+      </form>
+     </div>
+    </div><button id="open-chat" class="w-14 h-14 rounded-full bg-navy-600 hover:bg-navy-500 shadow-lg flex items-center justify-center text-white transition-all hover:scale-110 animate-pulse-glow"> <i data-lucide="message-circle" class="w-6 h-6"></i> </button>
+   </div>
+  </div>
+  <script>
+    // Photo upload handler
+    document.getElementById('photo-input').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = (event) => {
+          const profilePhoto = document.getElementById('profile-photo');
+          profilePhoto.style.backgroundImage = `url('${event.target.result}')`;
+          profilePhoto.style.backgroundSize = 'cover';
+          profilePhoto.style.backgroundPosition = 'center';
+          profilePhoto.innerHTML = '';
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+    const translations = {
+      en: {
+        nav_home: "Home", nav_about: "About", nav_skills: "Skills", nav_portfolio: "Portfolio", nav_testimonials: "Testimonials", nav_contact: "Contact",
+        hero_welcome: "Welcome to the official site of", hero_subtitle: "Entrepreneur • Community Builder • Visionary",
+        hero_cta_contact: "Contact Me", hero_cta_projects: "View Projects",
+        odaa_caption: "Odaa Bultum — Symbol of Oromo Unity & Peace",
+        about_label: "About", about_heading: "The Story Behind the Vision",
+        about_text: "Hussen Qassim is a visionary entrepreneur and community builder based in Seattle, Washington. With deep roots in the Oromo community, he bridges cultures and creates opportunities that uplift those around him.",
+        about_text_2: "Through his work, Hussen has touched countless lives — connecting people, fostering business relationships, and championing the values of unity, hard work, and mutual respect.",
+        stat_years: "Years Experience", stat_connections: "Connections", stat_projects: "Projects",
+        skills_label: "Expertise", skills_heading: "Skills & Expertise",
+        skill_business: "Business & Entrepreneurship", skill_business_desc: "Building and scaling ventures that create value for communities.",
+        skill_leadership: "Leadership & Community", skill_leadership_desc: "Inspiring diverse groups toward shared goals.",
+        skill_networking: "Networking & Relations", skill_networking_desc: "Connecting people to create meaningful partnerships.",
+        skill_community: "Community Engagement", skill_community_desc: "Building stronger communities in Seattle.",
+        skill_strategy: "Strategic Planning", skill_strategy_desc: "Developing strategies for sustainable growth.",
+        skill_advocacy: "Cultural Advocacy", skill_advocacy_desc: "Championing Oromo culture in the Pacific Northwest.",
+        portfolio_label: "Portfolio", portfolio_heading: "Projects & Achievements",
+        project_1_title: "Business Ventures", project_1_desc: "Multiple successful business initiatives serving the Seattle community.",
+        project_2_title: "Community Events", project_2_desc: "Organizing cultural events that bring the Oromo diaspora together.",
+        project_3_title: "Youth Mentorship", project_3_desc: "Guiding the next generation toward success and leadership.",
+        testimonials_label: "Testimonials", testimonials_heading: "What People Say",
+        testimonial_1: '"Hussen is a true leader. His dedication to the community is unmatched."',
+        testimonial_2: '"Working with Hussen opened doors I never thought possible."',
+        testimonial_3: '"His commitment to preserving our culture while building bridges is inspiring."',
+        contact_label: "Contact", contact_heading: "Get In Touch", contact_desc: "Have a question or just want to connect? Reach out below.",
+        contact_location: "Location", contact_email_label: "Email", social_follow: "Follow & Connect",
+        form_name: "Full Name", form_email: "Email Address", form_message: "Message", form_send: "Send Message",
+        newsletter_heading: "Stay Connected", newsletter_desc: "Subscribe for updates on community events and news.", newsletter_subscribe: "Subscribe",
+        footer_tagline: "Building bridges, empowering communities."
+      },
+      om: {
+        nav_home: "Mana", nav_about: "Waa'ee", nav_skills: "Dandeettii", nav_portfolio: "Hojii", nav_testimonials: "Ragaa", nav_contact: "Qunnamtii",
+        hero_welcome: "Baga nagaan dhuftan marsariitii", hero_subtitle: "Daldalaadha • Ijaarsa Hawaasaa • Mul'atadha",
+        hero_cta_contact: "Na Qunnamaa", hero_cta_projects: "Pirojektii Ilaalaa",
+        odaa_caption: "Odaa Bultum — Mallattoo Tokkummaa fi Nagaa Oromoo",
+        about_label: "Waa'ee", about_heading: "Seenaa Duuba Mul'ataa",
+        about_text: "Huseen Qaasim daldalaadha mul'ata qabu kan hawaasa ijaaru yoo ta'u Seattle, Washington keessa jiraata. Hidda gadi fageenyaa hawaasa Oromoo keessaa qabaachuun, aadaawwan walitti fidu.",
+        about_text_2: "Hojii isaatiin Huseen jireenya namoota hedduu tuqeera — namoota walitti fidu, hariiroo daldalaa guddisuu.",
+        stat_years: "Muuxannoo", stat_connections: "Walitti hidhiinsa", stat_projects: "Pirojektii",
+        skills_label: "Dandeettii", skills_heading: "Dandeettii fi Ogummaa",
+        skill_business: "Daldalaa fi Waliigalteen", skill_business_desc: "Daldalaa hawaasaaf bu'a buusuu ijaaru.",
+        skill_leadership: "Hooggansa fi Hawaasa", skill_leadership_desc: "Garee adda addaa kakaasuu.",
+        skill_networking: "Networkii fi Hariiroo", skill_networking_desc: "Namoota walitti fiduu.",
+        skill_community: "Hirmaannaa Hawaasaa", skill_community_desc: "Hawaasa cimaa Seattle keessatti ijaaru.",
+        skill_strategy: "Karoora Tarsiimoo", skill_strategy_desc: "Guddina itti fufiinsa qabuuf tarsiimoo baasuu.",
+        skill_advocacy: "Falmiitummaa Aadaa", skill_advocacy_desc: "Aadaa Oromoo Pacific Northwest keessatti beeksisuu.",
+        portfolio_label: "Hojii", portfolio_heading: "Pirojektii fi Galma'iinsa",
+        project_1_title: "Daldalaa", project_1_desc: "Daldalaa milkaa'aa hawaasa Seattle tajaajilu.",
+        project_2_title: "Sagantaa Hawaasaa", project_2_desc: "Sagantaa aadaa Oromoo diaspora walitti fidu qopheessuu.",
+        project_3_title: "Gorsa Dargaggoo", project_3_desc: "Dhalootaa itti aanu gara milkaa'inaatti qajeelchuu.",
+        testimonials_label: "Ragaa", testimonials_heading: "Namootni Maal Jedhu",
+        testimonial_1: '"Huseen hogganaa dhugaati. Ciminnaan isaa hawaasaaf hin qixxaatu."',
+        testimonial_2: '"Huseen waliin hojjechuun balbala yaadnee hin beekne naa bane."',
+        testimonial_3: '"Kutannoon isaa aadaa keenya kunuunsaa riqicha ijaaruuf qabu nama kakaasa."',
+        contact_label: "Qunnamtii", contact_heading: "Nu Qunnamaa", contact_desc: "Gaaffii qabduu? Armaan gaditti barreessaa.",
+        contact_location: "Bakka", contact_email_label: "Imeelii", social_follow: "Hordofaa & Walitti Hidhamaa",
+        form_name: "Maqaa Guutuu", form_email: "Imeelii", form_message: "Ergaa", form_send: "Ergaa Ergi",
+        newsletter_heading: "Walitti Hidhamaa", newsletter_desc: "Odeeffannoo sagantaa hawaasaaf galmaa'aa.", newsletter_subscribe: "Galmaa'i",
+        footer_tagline: "Riqicha ijaaru, hawaasa cimsuu."
+      },
+      am: {
+        nav_home: "መነሻ", nav_about: "ስለ", nav_skills: "ክህሎት", nav_portfolio: "ስራዎች", nav_testimonials: "ምስክርነት", nav_contact: "ያግኙን",
+        hero_welcome: "እንኳን ወደ ኦፊሴላዊ ድህረ ገጽ በደህና መጡ", hero_subtitle: "ስራ ፈጣሪ • የማህበረሰብ ግንባታ • ራዕይ ያለው",
+        hero_cta_contact: "ያግኙን", hero_cta_projects: "ፕሮጀክቶችን ይመልከቱ",
+        odaa_caption: "ኦዳ ቡልቱም — የኦሮሞ አንድነት እና ሰላም ምልክት",
+        about_label: "ስለ", about_heading: "ከራዕይ ጀርባ ያለ ታሪክ",
+        about_text: "ሁሴን ቃሲም በሲያትል ዋሽንግተን የሚገኝ ራዕይ ያለው ስራ ፈጣሪ እና የማህበረሰብ ግንባታ ባለሙያ ነው።",
+        about_text_2: "በስራው ሁሴን የብዙ ሰዎችን ህይወት ነክቷል — ሰዎችን ማገናኘት፣ የንግድ ግንኙነቶችን ማጎልበት።",
+        stat_years: "ልምድ ዓመታት", stat_connections: "ግንኙነቶች", stat_projects: "ፕሮጀክቶች",
+        skills_label: "ክህሎት", skills_heading: "ክህሎት እና እውቀት",
+        skill_business: "ንግድ እና ስራ ፈጠራ", skill_business_desc: "ለማህበረሰብ ዋጋ የሚፈጥሩ ንግዶችን መገንባት።",
+        skill_leadership: "አመራር እና ማህበረሰብ", skill_leadership_desc: "የተለያዩ ቡድኖችን ማነሳሳት።",
+        skill_networking: "ትስስር እና ግንኙነት", skill_networking_desc: "ሰዎችን ማገናኘት።",
+        skill_community: "የማህበረሰብ ተሳትፎ", skill_community_desc: "በሲያትል ጠንካራ ማህበረሰብ መገንባት።",
+        skill_strategy: "ስትራቴጂካዊ ዕቅድ", skill_strategy_desc: "ለዘላቂ እድገት ስትራቴጂ ማውጣት።",
+        skill_advocacy: "የባህል ጥብቅና", skill_advocacy_desc: "የኦሮሞ ባህል በፓሲፊክ ሰሜን ምዕራብ ማስተዋወቅ።",
+        portfolio_label: "ስራዎች", portfolio_heading: "ፕሮጀክቶች እና ስኬቶች",
+        project_1_title: "የንግድ ስራዎች", project_1_desc: "የሲያትል ማህበረሰብን የሚያገለግሉ ንግዶች።",
+        project_2_title: "የማህበረሰብ ዝግጅቶች", project_2_desc: "የኦሮሞ ዲያስፖራን አንድ ላይ የሚያመጡ ዝግጅቶች።",
+        project_3_title: "የወጣቶች አማካሪ", project_3_desc: "ቀጣዩን ትውልድ ወደ ስኬት መምራት።",
+        testimonials_label: "ምስክርነት", testimonials_heading: "ሰዎች ምን ይላሉ",
+        testimonial_1: '"ሁሴን እውነተኛ መሪ ነው። ለማህበረሰቡ ያለው ቁርጠኝነት ወደር የለውም።"',
+        testimonial_2: '"ከሁሴን ጋር መስራት ያልገመትኩትን በር ከፈተልኝ።"',
+        testimonial_3: '"ባህላችንን እየጠበቀ ድልድይ የመገንባት ቁርጠኝነቱ አነቃቂ ነው።"',
+        contact_label: "ያግኙን", contact_heading: "ያግኙን", contact_desc: "ጥያቄ አለዎት? ከዚህ በታች ይጻፉ።",
+        contact_location: "ቦታ", contact_email_label: "ኢሜይል", social_follow: "ይከተሉ እና ይገናኙ",
+        form_name: "ሙሉ ስም", form_email: "ኢሜይል", form_message: "መልዕክት", form_send: "መልዕክት ላክ",
+        newsletter_heading: "ይገናኙ", newsletter_desc: "ስለ ማህበረሰብ ዝግጅቶች ዝመናዎችን ይቀበሉ።", newsletter_subscribe: "ይመዝገቡ",
+        footer_tagline: "ድልድይ መገንባት፣ ማህበረሰቦችን ማብቃት።"
+      }
+    };
+
+    let currentLang = 'en';
+    let currentData = [];
+
+    // Language switcher
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+        if (btn.dataset.lang !== lang) { btn.classList.add('text-gray-400'); btn.classList.remove('text-white'); }
+      });
+      document.querySelectorAll('[data-lang-key]').forEach(el => {
+        const key = el.dataset.langKey;
+        if (translations[lang] && translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+      if (lang === 'am') document.body.classList.add('font-ethiopic');
+      else document.body.classList.remove('font-ethiopic');
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    // Dark mode
+    const themeToggle = document.getElementById('theme-toggle');
+    let darkMode = false;
+    themeToggle.addEventListener('click', () => {
+      darkMode = !darkMode;
+      document.getElementById('app-wrapper').classList.toggle('dark-mode', darkMode);
+    });
+
+    // Mobile menu
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+    // Section reveal on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.section-reveal').forEach(el => observer.observe(el));
+
+    // Chatbot
+    const chatResponses = {
+      hello: "Assalamu Alaikum! How can I help you learn more about Hussen Qassim?",
+      about: "Hussen Qassim is an entrepreneur and community builder based in Seattle, WA. He's deeply connected to the Oromo community and works to uplift those around him.",
+      contact: "You can reach Hussen through the contact form on this page, or connect on Facebook: facebook.com/carcar.haadii",
+      projects: "Hussen is involved in business ventures, community events, and youth mentorship programs in the Seattle area.",
+      community: "Hussen is a pillar of the Oromo community in Seattle, organizing cultural events and supporting diaspora connections.",
+      default: "Thank you for your interest! You can learn more by exploring the sections above, or reach out through the contact form. Is there anything specific you'd like to know?"
+    };
+
+    function getChatResponse(msg) {
+      const lower = msg.toLowerCase();
+      if (lower.includes('hello') || lower.includes('hi') || lower.includes('salam')) return chatResponses.hello;
+      if (lower.includes('about') || lower.includes('who')) return chatResponses.about;
+      if (lower.includes('contact') || lower.includes('reach') || lower.includes('email')) return chatResponses.contact;
+      if (lower.includes('project') || lower.includes('work') || lower.includes('business')) return chatResponses.projects;
+      if (lower.includes('community') || lower.includes('oromo') || lower.includes('event')) return chatResponses.community;
+      return chatResponses.default;
+    }
+
+    document.getElementById('open-chat').addEventListener('click', () => {
+      document.getElementById('chat-window').classList.add('open');
+      document.getElementById('open-chat').style.display = 'none';
+      lucide.createIcons();
+    });
+    document.getElementById('close-chat').addEventListener('click', () => {
+      document.getElementById('chat-window').classList.remove('open');
+      document.getElementById('open-chat').style.display = 'flex';
+    });
+
+    document.getElementById('chat-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const msg = input.value.trim();
+      if (!msg) return;
+      const msgs = document.getElementById('chat-messages');
+      msgs.innerHTML += `<div class="flex justify-end"><div class="bg-navy-600 rounded-xl rounded-tr-none p-3 max-w-[80%]"><p class="text-white text-xs">${msg}</p></div></div>`;
+      input.value = '';
+      setTimeout(() => {
+        const response = getChatResponse(msg);
+        msgs.innerHTML += `<div class="flex gap-2"><div class="w-6 h-6 rounded-full bg-navy-600 flex items-center justify-center flex-shrink-0 mt-1"><i data-lucide="bot" class="w-3 h-3 text-white"></i></div><div class="bg-navy-800 rounded-xl rounded-tl-none p-3 max-w-[80%]"><p class="text-navy-200 text-xs">${response}</p></div></div>`;
+        msgs.scrollTop = msgs.scrollHeight;
+        lucide.createIcons();
+      }, 600);
+    });
+
+    // Data SDK initialization
+    const dataHandler = { onDataChanged(data) {} };
+
+    async function initApp() {
+      const result = await window.dataSdk.init(dataHandler);
+      if (!result.isOk) console.error("Data SDK init failed");
+    }
+    initApp();
+
+    // Contact form
+    let lastSubmitTime = 0;
+    document.getElementById('contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (document.getElementById('honeypot').value) return;
+      
+      const now = Date.now();
+      if (now - lastSubmitTime < 30000) {
+        showFormStatus('Please wait before sending another message.', 'error');
+        return;
+      }
+      
+      const btn = document.getElementById('submit-btn');
+      btn.disabled = true;
+      btn.innerHTML = '<svg class="animate-spin w-5 h-5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none" opacity="0.25"/><path fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg> Sending...';
+      
+      const name = document.getElementById('contact-name').value;
+      const email = document.getElementById('contact-email').value;
+      const message = document.getElementById('contact-message').value;
+      
+      const result = await window.dataSdk.create({
+        name, email, message,
+        submitted_at: new Date().toISOString(),
+        type: 'contact'
+      });
+      
+      if (result.isOk) {
+        lastSubmitTime = now;
+        showFormStatus('Message sent successfully! Hussen will get back to you.', 'success');
+        e.target.reset();
+      } else {
+        showFormStatus('Failed to send. Please try again.', 'error');
+      }
+      
+      btn.disabled = false;
+      btn.innerHTML = '<i data-lucide="send" class="w-4 h-4"></i><span>Send Message</span>';
+      lucide.createIcons();
+    });
+
+    // Newsletter form
+    document.getElementById('newsletter-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById('newsletter-btn');
+      const email = document.getElementById('newsletter-email').value;
+      btn.disabled = true;
+      btn.textContent = '...';
+      
+      const result = await window.dataSdk.create({
+        name: '', email, message: 'Newsletter subscription',
+        submitted_at: new Date().toISOString(),
+        type: 'newsletter'
+      });
+      
+      const status = document.getElementById('newsletter-status');
+      status.classList.remove('hidden');
+      if (result.isOk) {
+        status.className = 'text-sm mt-3 text-green-400';
+        status.textContent = '✓ Subscribed successfully!';
+        document.getElementById('newsletter-email').value = '';
+      } else {
+        status.className = 'text-sm mt-3 text-red-400';
+        status.textContent = 'Failed. Please try again.';
+      }
+      btn.disabled = false;
+      btn.textContent = 'Subscribe';
+    });
+
+    function showFormStatus(msg, type) {
+      const el = document.getElementById('form-status');
+      el.classList.remove('hidden');
+      el.className = `text-center text-sm py-2 rounded-lg ${type === 'success' ? 'bg-green-50 text-green-700' : 'bg-red-50 text-red-700'}`;
+      el.textContent = msg;
+      setTimeout(() => el.classList.add('hidden'), 5000);
+    }
+
+    // Element SDK
+    const defaultConfig = {
+      hero_title: "HUSSEN QASSIM",
+      hero_subtitle: "Entrepreneur • Community Builder • Visionary",
+      about_heading: "The Story Behind the Vision",
+      about_text: "Hussen Qassim is a visionary entrepreneur and community builder based in Seattle, Washington. With deep roots in the Oromo community, he bridges cultures and creates opportunities that uplift those around him.",
+      contact_heading: "Get In Touch",
+      background_color: "#0f1a2e",
+      surface_color: "#ffffff",
+      text_color: "#1a2744",
+      primary_action_color: "#4c6ef5",
+      secondary_action_color: "#5c7cfa",
+      font_family: "Sora",
+      font_size: 16
+    };
+
+    async function onConfigChange(config) {
+      const heroTitle = document.getElementById('hero-title');
+      if (heroTitle) {
+        const parts = (config.hero_title || defaultConfig.hero_title).split(' ');
+        heroTitle.innerHTML = `${parts[0] || ''}<br><span class="gradient-text">${parts.slice(1).join(' ') || ''}</span>`;
+      }
+      const heroSub = document.getElementById('hero-subtitle');
+      if (heroSub) heroSub.textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+      const aboutH = document.getElementById('about-heading');
+      if (aboutH) aboutH.textContent = config.about_heading || defaultConfig.about_heading;
+      const aboutT = document.getElementById('about-text');
+      if (aboutT) aboutT.textContent = config.about_text || defaultConfig.about_text;
+      const contactH = document.getElementById('contact-heading');
+      if (contactH) contactH.textContent = config.contact_heading || defaultConfig.contact_heading;
+
+      // Colors
+      const bg = config.background_color || defaultConfig.background_color;
+      const surface = config.surface_color || defaultConfig.surface_color;
+      const text = config.text_color || defaultConfig.text_color;
+      const primary = config.primary_action_color || defaultConfig.primary_action_color;
+      const secondary = config.secondary_action_color || defaultConfig.secondary_action_color;
+
+      document.getElementById('hero').style.background = `linear-gradient(135deg, ${bg} 0%, ${text} 40%, ${bg} 100%)`;
+      document.querySelectorAll('.bg-white').forEach(el => el.style.backgroundColor = surface);
+      document.querySelectorAll('h2, h3').forEach(el => { if (!el.closest('#hero') && !el.closest('#testimonials')) el.style.color = text; });
+      
+      // Font
+      const font = config.font_family || defaultConfig.font_family;
+      const size = config.font_size || defaultConfig.font_size;
+      document.body.style.fontFamily = `${font}, Sora, sans-serif`;
+      document.querySelectorAll('h1').forEach(el => el.style.fontSize = `${size * 3.5}px`);
+      document.querySelectorAll('h2').forEach(el => el.style.fontSize = `${size * 2}px`);
+      document.querySelectorAll('p').forEach(el => { if (!el.style.fontSize) el.style.fontSize = `${size}px`; });
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+          { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
+          { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ["hero_title", config.hero_title || defaultConfig.hero_title],
+        ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+        ["about_heading", config.about_heading || defaultConfig.about_heading],
+        ["about_text", config.about_text || defaultConfig.about_text],
+        ["contact_heading", config.contact_heading || defaultConfig.contact_heading]
+      ]);
+    }
+
+    window.elementSdk.init({ defaultConfig, onConfigChange, mapToCapabilities, mapToEditPanelValues });
+
+    // Init Lucide icons
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f87f2f6a3f68c19',t:'MTc3ODIzNzkwNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
